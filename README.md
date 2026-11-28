@@ -1,4 +1,4 @@
-Código de Instrucciones Simbólicas para Novatos y Expertos# CISNE-BB-BBC
+# CISNE-BB-BBC
 
 **Código de Instrucciones Simbólicas para Novatos y Expertos, derivado de BBC BASIC para BBC Micro**
 
