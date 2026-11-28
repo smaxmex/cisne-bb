@@ -1,33 +1,33 @@
-# BASICO-BB-C64
+# CISNE-BB-C64
 
-**BASado en Idioma Castellano y Operativo, derivado de BBC BASIC para Commodore 64**
+**Código de Instrucciones Simbólicas para Novatos y Expertos, derivado de BBC BASIC para Commodore 64**
 
-BASICO-BB es una adaptación del célebre lenguaje **BBC BASIC**, caracterizada por la localización de los comandos al idioma español. En su estado actual, las palabras clave y las instrucciones de BASIC han sido traducidas en su totalidad, mientras que los mensajes de error aún se encuentran en fase de finalización.
+CISNE-BB es una adaptación del célebre lenguaje **BBC BASIC**, caracterizada por la localización de los comandos al idioma español. En su estado actual, las palabras clave y las instrucciones de BASIC han sido traducidas en su totalidad, mientras que los mensajes de error aún se encuentran en fase de finalización.
 
 ## Compatibilidad e intercambiabilidad de los códigos fuente
 
 Gracias a la estructura interna heredada de BBC BASIC, las instrucciones del lenguaje no se guardan como texto sin formato, sino en forma de **tokens numéricos**. Esto garantiza una total compatibilidad bidireccional entre los programas:
 
-* **De BBC BASIC a BASICO**: Un programa guardado en BBC BASIC puede cargarse en BASICO. Las palabras clave se mostrarán e interpretarán automáticamente con sus comandos correspondientes en español.
+* **De BBC BASIC a CISNE-BB**: Un programa guardado en BBC BASIC puede cargarse en BASICO. Las palabras clave se mostrarán e interpretarán automáticamente con sus comandos correspondientes en español.
 
-* **De BASICO a BBC BASIC**: Un programa guardado en BASICO, una vez abierto de nuevo en el entorno original de BBC BASIC, mostrará y ejecutará los comandos en su forma estándar en inglés.
+* **De CISNE-BB a BBC BASIC**: Un programa guardado en BASICO, una vez abierto de nuevo en el entorno original de BBC BASIC, mostrará y ejecutará los comandos en su forma estándar en inglés.
 
 ## Notas y advertencias sobre las variables
 
 Aunque la estructura del código sigue siendo perfectamente compatible, se debe prestar atención a los **nombres de las variables**:
 
-1. Dado que BASICO utiliza palabras clave en español, un nombre de variable válido en el BBC BASIC en inglés podría coincidir con una nueva instrucción reservada en BASICO (y viceversa), generando conflictos de sintaxis.
+1. Dado que CISNE-BB utiliza palabras clave en español, un nombre de variable válido en el BBC BASIC en inglés podría coincidir con una nueva instrucción reservada en CISNE-BB (y viceversa), generando conflictos de sintaxis.
 
 2. Siempre es recomendable elegir nombres de variables neutros o comprobar que no coincidan con las palabras clave tokenizadas de la versión de destino.
 
 ## Requisitos y uso
 
-Para ejecutar **BASILICO-BB-C64** en un emulador de Commodore 64 (ej. VICE) o en un Commodore 64 / 128 real:
+Para ejecutar **CISNE-BB-C64** en un emulador de Commodore 64 (ej. VICE) o en un Commodore 64 / 128 real:
 
 1. Descargar el archivo PRG del sistema.
 2. Cargarlo y ejecutarlo mediante el comando:
 ```basic
-LOAD "BASILICO-BB",8
+LOAD "CISNE-BB",8
 RUN
 ```
 
