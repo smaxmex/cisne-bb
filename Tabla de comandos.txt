@@ -1,4 +1,4 @@
-CISNE BB         BBC BASIC
+CISNE BB          BBC BASIC
 
 A                 TO
 ABS               ABS
@@ -129,4 +129,4 @@ TOMAB#	           BGET#
 
 Se ha eliminado el comando LET, ya que no es necesario.
 
-El ensamblador integrado funciona, pero presenta algunas anomalías. Por ejemplo, la instrucción ORA 6502 del ensamblador del CISNE se ha convertido en OA, utilizando el token OR de BBC BASIC. Preferí priorizar la traducción correcta al castellano —O— del comando OR en lugar de dejar intacta la instrucción ORA del ensamblador.
+El ensamblador integrado funciona, pero presenta algunas anomalías. Por ejemplo, la instrucción ORA 6502 del ensamblador del CISNE se ha convertido en OA, utilizando el token OR de BBC BASIC. Preferí priorizar la traducción correcta al castellano - O - del comando OR en lugar de dejar intacta la instrucción ORA del ensamblador.
