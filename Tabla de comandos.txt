@@ -132,7 +132,4 @@ TOMAB#	           BGET#
 
 Se ha eliminado el comando LET, ya que no es necesario.
 
-El ensamblador integrado funciona, pero presenta algunas anomalías. Por ejemplo, la instrucción ORA 6502 del ensamblador del CISNE se ha convertido en OA, utilizando el token OR de BBC BASIC. Preferí priorizar la traducción correcta al castellanoIl comando LET è stato tolto, non essendo necessario.
-
-L'assemblatore integrato funziona, ma ci sono anomalie. Ad esempio, l'istruzione ORA del 6502 nell'assemblatore del BASILICO è diventata OA, usando il token OR del BBC BASIC. Ho preferito privilegiare la corretta traduzione in italiano - O - del comando OR piuttosto che lasciare intatta l'istruzione ORA dell'Assembly.
- —O— del comando OR en lugar de dejar intacta la instrucción ORA del ensamblador.
+El ensamblador integrado funciona, pero presenta algunas anomalías. Por ejemplo, la instrucción ORA 6502 del ensamblador del CISNE se ha convertido en OA, utilizando el token OR de BBC BASIC. Preferí priorizar la traducción correcta al castellano - O - del comando OR en lugar de dejar intacta la instrucción ORA del ensamblador.
